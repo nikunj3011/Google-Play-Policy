@@ -1,18 +1,21 @@
-export type StickerApp = {
+export type PublishedApp = {
   slug: string
   name: string
   shortName: string
   packageName: string
   accent: string
+  /** Which policy text the app uses. */
+  policy: 'stickers' | 'paperledger'
 }
 
-export const apps: StickerApp[] = [
+export const apps: PublishedApp[] = [
   {
     slug: 'clash-royale-stickers',
     name: 'CR Stickers - WhatsApp',
     shortName: 'CR Stickers',
     packageName: 'com.nikunj.ClashRoyaleStickers',
     accent: '#ff7356',
+    policy: 'stickers',
   },
   {
     slug: 'genshin-impact-stickers',
@@ -20,6 +23,7 @@ export const apps: StickerApp[] = [
     shortName: 'Genshin Stickers',
     packageName: 'com.genshin.stickers',
     accent: '#d8b872',
+    policy: 'stickers',
   },
   {
     slug: 'honkai-star-rail-stickers',
@@ -27,6 +31,7 @@ export const apps: StickerApp[] = [
     shortName: 'Honkai: Star Rail',
     packageName: 'com.nikunj.HonkaiStarRailStickers',
     accent: '#6ca8ff',
+    policy: 'stickers',
   },
   {
     slug: 'wuthering-waves-stickers',
@@ -34,6 +39,7 @@ export const apps: StickerApp[] = [
     shortName: 'Wuthering Waves',
     packageName: 'com.evolveddna.wuwastickers',
     accent: '#56d8cb',
+    policy: 'stickers',
   },
   {
     slug: 'zenless-zone-zero-stickers',
@@ -41,6 +47,15 @@ export const apps: StickerApp[] = [
     shortName: 'Zenless Zone Zero',
     packageName: 'com.nikunj.ZZZStickers',
     accent: '#e6dd48',
+    policy: 'stickers',
+  },
+  {
+    slug: 'paperledger',
+    name: 'PaperLedger: Receipt Scanner',
+    shortName: 'PaperLedger',
+    packageName: 'com.evolveddna.ledger',
+    accent: '#7fd1a0',
+    policy: 'paperledger',
   },
 ]
 

@@ -25,9 +25,15 @@ After GitHub Pages is enabled for this repository with **GitHub Actions** as its
 - Honkai: Star Rail Stickers: `https://nikunj3011.github.io/Google-Play-Policy/#/privacy/honkai-star-rail-stickers`
 - Wuthering Waves Stickers: `https://nikunj3011.github.io/Google-Play-Policy/#/privacy/wuthering-waves-stickers`
 - Zenless Zone Zero Stickers: `https://nikunj3011.github.io/Google-Play-Policy/#/privacy/zenless-zone-zero-stickers`
+- PaperLedger: Receipt Scanner: `https://nikunj3011.github.io/Google-Play-Policy/#/privacy/paperledger`
 
 ## Updating an app
 
-App names, package names, colors, and URL slugs are maintained in `src/apps.ts`. Shared policy language lives in `src/pages/PrivacyPolicy.tsx`.
+App names, package names, colors, and URL slugs are maintained in `src/apps.ts`. Each app's `policy` value picks its text:
+
+- `stickers`: `src/pages/StickerPolicy.tsx`, shared by all sticker apps.
+- `paperledger`: `src/pages/PaperLedgerPolicy.tsx`. The app shows the same wording under Settings, About, so change both together.
+
+The page layout is in `src/components/PolicyPage.tsx`.
 
 > Privacy policies should be reviewed whenever an app adds a new SDK, account system, analytics service, backend, permission, or data use.
