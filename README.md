@@ -26,6 +26,7 @@ After GitHub Pages is enabled for this repository with **GitHub Actions** as its
 - Wuthering Waves Stickers: `https://nikunj3011.github.io/Google-Play-Policy/#/privacy/wuthering-waves-stickers`
 - Zenless Zone Zero Stickers: `https://nikunj3011.github.io/Google-Play-Policy/#/privacy/zenless-zone-zero-stickers`
 - PaperLedger: Receipt Scanner: `https://nikunj3011.github.io/Google-Play-Policy/#/privacy/paperledger`
+- Space Infinity 3D Solar System: `https://nikunj3011.github.io/Google-Play-Policy/#/privacy/space-infinity`
 
 ## Updating an app
 
@@ -33,6 +34,7 @@ App names, package names, colors, and URL slugs are maintained in `src/apps.ts`.
 
 - `stickers`: `src/pages/StickerPolicy.tsx`, shared by all sticker apps.
 - `paperledger`: `src/pages/PaperLedgerPolicy.tsx`. The app shows the same wording under Settings, About, so change both together.
+- `spaceinfinity`: `src/pages/SpaceInfinityPolicy.tsx`. The Space-App repository keeps a spare copy in `play-store/privacy-policy.html`.
 
 The page layout is in `src/components/PolicyPage.tsx`.
 

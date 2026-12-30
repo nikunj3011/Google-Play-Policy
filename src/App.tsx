@@ -2,9 +2,10 @@ import { Navigate, Route, Routes } from 'react-router-dom'
 import { apps } from './apps'
 import Home from './pages/Home'
 import PaperLedgerPolicy from './pages/PaperLedgerPolicy'
+import SpaceInfinityPolicy from './pages/SpaceInfinityPolicy'
 import StickerPolicy from './pages/StickerPolicy'
 
-const policies = { stickers: StickerPolicy, paperledger: PaperLedgerPolicy }
+const policies = { stickers: StickerPolicy, paperledger: PaperLedgerPolicy, spaceinfinity: SpaceInfinityPolicy }
 
 export default function App() {
   return (

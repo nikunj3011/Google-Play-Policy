@@ -5,7 +5,7 @@ export type PublishedApp = {
   packageName: string
   accent: string
   /** Which policy text the app uses. */
-  policy: 'stickers' | 'paperledger'
+  policy: 'stickers' | 'paperledger' | 'spaceinfinity'
 }
 
 export const apps: PublishedApp[] = [
@@ -56,6 +56,14 @@ export const apps: PublishedApp[] = [
     packageName: 'com.evolveddna.ledger',
     accent: '#7fd1a0',
     policy: 'paperledger',
+  },
+  {
+    slug: 'space-infinity',
+    name: 'Space Infinity 3D Solar System',
+    shortName: 'Space Infinity',
+    packageName: 'evolveddna.spaceinfinity',
+    accent: '#d9d2ce',
+    policy: 'spaceinfinity',
   },
 ]
 
